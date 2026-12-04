@@ -3,6 +3,8 @@
 # Web:      python -m pygbag .
 import asyncio
 
+import pygame  # noqa: F401  pygbag only loads packages it sees imported in main.py
+
 from app import main
 
 asyncio.run(main())
